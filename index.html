@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding RSVP — Feb 2027 Celebrations</title>
+  <meta name="description" content="RSVP for our February 2027 wedding celebrations in TN and Madurai (MDU), including travel and stay logistics.">
+
+  <!-- Fonts: Festive serif display + crisp readable sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: {
+              50: '#FFFCF8',
+              100: '#FDF8F2',
+              200: '#F7EDE0',
+              300: '#ECDAC3',
+            },
+            maroon: {
+              700: '#84202F',
+              800: '#6E1423',
+              900: '#530D19',
+              950: '#380710',
+            },
+            terracotta: {
+              500: '#C4553D',
+              600: '#A8422C',
+              700: '#8C3320',
+            },
+            gold: {
+              100: '#FBF4E2',
+              200: '#F4E3B8',
+              400: '#D4AF37',
+              500: '#B88928',
+              600: '#966D19',
+            },
+            espresso: {
+              700: '#5B3D41',
+              900: '#2A1619',
+            },
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            festive: '0 10px 30px -10px rgba(83, 13, 25, 0.12)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    body {
+      background-color: #FDF8F2;
+      color: #2A1619;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Subtle traditional jali / arch backdrop pattern */
+    .hero-pattern {
+      background-color: #530D19;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(196, 85, 61, 0.25) 0%, transparent 45%),
+        repeating-linear-gradient(
+          45deg,
+          rgba(212, 175, 55, 0.04) 0px,
+          rgba(212, 175, 55, 0.04) 1px,
+          transparent 1px,
+          transparent 24px
+        );
+    }
+
+    /* Prevent iOS auto-zoom and maintain >= 48px mobile tap targets */
+    input[type="text"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="datetime-local"],
+    textarea {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-height: 48px;
+    }
+
+    @media (pointer: coarse) {
+      input[type="text"],
+      input[type="tel"],
+      input[type="number"],
+      input[type="datetime-local"],
+      textarea {
+        min-height: 52px;
+      }
+    }
+
+    /* High-contrast accessible focus ring */
+    :is(a, button, input, textarea, select):focus-visible {
+      outline: 3px solid #B88928;
+      outline-offset: 2px;
+    }
+
+    /* Native :user-invalid / :user-valid styling with class fallbacks */
+    .form-control {
+      border: 1.5px solid #8A6D6F;
+      background-color: #FFFCF8;
+      transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .form-control:is(:user-invalid, .user-invalid-fallback) {
+      border-color: #B91C1C;
+      background-color: #FEF2F2;
+    }
+
+    .form-control:is(:user-valid, .user-valid-fallback):not(:placeholder-shown) {
+      border-color: #15803D;
+    }
+
+    .error-msg {
+      display: none;
+      color: #B91C1C;
+      font-size: 0.875rem;
+      font-weight: 500;
+      margin-top: 0.375rem;
+    }
+
+    .form-control:is(:user-invalid, .user-invalid-fallback) + .error-msg {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.375rem;
+    }
+
+    /* Interactive card checkboxes & radios using :has() */
+    .choice-tile {
+      min-height: 52px;
+      border: 1.5px solid #D9C3B0;
+      background-color: #FFFCF8;
+      transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .choice-tile:has(input:checked) {
+      border-color: #6E1423;
+      background-color: #FBF4E2;
+      box-shadow: 0 0 0 1px #6E1423;
+    }
+
+    .choice-tile input {
+      accent-color: #6E1423;
+      width: 1.25rem;
+      height: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    /* Parent fieldset error highlight */
+    .fieldset-invalid {
+      border-color: #B91C1C !important;
+      background-color: #FEF2F2 !important;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-200 selection:text-maroon-950">
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header class="hero-pattern relative overflow-hidden text-ivory-50 border-b-4 border-gold-400">
+    <!-- Decorative corner lotus/mandala SVG accents -->
+    <svg aria-hidden="true" class="pointer-events-none absolute -top-16 -right-16 h-64 w-64 text-gold-400/15" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M100 18 C115 55 145 85 182 100 C145 115 115 145 100 182 C85 145 55 115 18 100 C55 85 85 55 100 18 Z" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+
+    <div class="relative mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16 text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-gold-400/50 bg-maroon-950/60 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-gold-200">
+        <span aria-hidden="true">✦</span>
+        <span>Shubh Vivah Invitation</span>
+        <span aria-hidden="true">✦</span>
+      </div>
+
+      <h1 class="mt-5 font-display text-4xl font-bold tracking-tight text-ivory-50 sm:text-5xl md:text-6xl">
+        Celebrate With Us
+      </h1>
+
+      <p class="mx-auto mt-4 max-w-xl text-base text-ivory-200 sm:text-lg">
+        Together with our families, we joyfully invite you to join our wedding celebrations across
+        <strong class="font-semibold text-gold-200">TN (Bride’s Town)</strong> and
+        <strong class="font-semibold text-gold-200">MDU (Groom’s Town)</strong>.
+      </p>
+
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm font-medium text-gold-200">
+        <span class="inline-flex items-center gap-1.5 rounded-lg bg-maroon-950/50 px-3 py-1.5 border border-gold-400/30">
+          <svg aria-hidden="true" class="h-4 w-4 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+          </svg>
+          February 10 – 13, 2027
+        </span>
+        <span class="inline-flex items-center gap-1.5 rounded-lg bg-maroon-950/50 px-3 py-1.5 border border-gold-400/30">
+          <svg aria-hidden="true" class="h-4 w-4 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          TN &amp; MDU
+        </span>
+      </div>
+
+      <div class="mt-8">
+        <a href="#rsvp-section"
+           class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-gold-400 px-7 py-3 text-base font-bold text-maroon-950 shadow-lg transition hover:bg-gold-200 active:scale-[0.99]">
+          <span>RSVP Now</span>
+          <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14 space-y-12">
+
+    <!-- ==================== EVENT SCHEDULE ==================== -->
+    <section aria-labelledby="schedule-heading">
+      <div class="text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-600">Ceremonies &amp; Festivities</p>
+        <h2 id="schedule-heading" class="mt-1 font-display text-3xl font-bold text-maroon-900 sm:text-4xl">
+          Wedding Event Schedule
+        </h2>
+        <div class="mx-auto mt-3 flex items-center justify-center gap-2" aria-hidden="true">
+          <span class="h-px w-12 bg-gold-500/60"></span>
+          <span class="text-gold-600 text-sm">❖</span>
+          <span class="h-px w-12 bg-gold-500/60"></span>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-5">
+        <!-- Event Card 1: Feb 10 Evening -->
+        <article class="rounded-2xl border border-gold-400/50 bg-ivory-50 p-5 sm:p-6 shadow-festive relative overflow-hidden">
+          <div class="absolute inset-y-0 left-0 w-1.5 bg-terracotta-500" aria-hidden="true"></div>
+          <div class="pl-2 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center rounded-md bg-maroon-800 px-2.5 py-1 text-xs font-bold tracking-wide text-ivory-50">
+                  Feb 10, 2027 • Evening
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-md border border-gold-500/40 bg-gold-100 px-2.5 py-1 text-xs font-semibold text-maroon-900">
+                  <span aria-hidden="true">✨</span> Dress Code: Festive Ethnic / Indo-Western
+                </span>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-maroon-900">
+                Groom’s Arrival &amp; Reception
+              </h3>
+              <p class="text-sm font-medium text-espresso-700 flex items-center gap-1.5">
+                <svg aria-hidden="true" class="h-4 w-4 text-terracotta-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span><strong>TN (Bride’s Town)</strong> — Placeholder Reception Venue</span>
+              </p>
+              <p class="text-sm text-espresso-700">
+                Warm welcome (<em>Janavasam</em> / Baraat), evening hospitality, and celebratory dinner.
+              </p>
+            </div>
+            <div class="shrink-0 pt-1">
+              <a href="https://maps.google.com/?q=TN+Brides+Town+Reception+Venue"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl border-2 border-maroon-800 bg-ivory-100 px-4 py-2.5 text-sm font-bold text-maroon-900 transition hover:bg-maroon-800 hover:text-ivory-50">
+                <svg aria-hidden="true" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>
+                </svg>
+                <span>Google Maps Venue</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event Card 2: Feb 11 Morning -->
+        <article class="rounded-2xl border border-gold-400/50 bg-ivory-50 p-5 sm:p-6 shadow-festive relative overflow-hidden">
+          <div class="absolute inset-y-0 left-0 w-1.5 bg-maroon-800" aria-hidden="true"></div>
+          <div class="pl-2 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center rounded-md bg-maroon-800 px-2.5 py-1 text-xs font-bold tracking-wide text-ivory-50">
+                  Feb 11, 2027 • Morning
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-md border border-gold-500/40 bg-gold-100 px-2.5 py-1 text-xs font-semibold text-maroon-900">
+                  <span aria-hidden="true">🪷</span> Dress Code: Traditional Silk / Ethnic Wear
+                </span>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-maroon-900">
+                Marriage Ceremony
+              </h3>
+              <p class="text-sm font-medium text-espresso-700 flex items-center gap-1.5">
+                <svg aria-hidden="true" class="h-4 w-4 text-terracotta-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span><strong>TN (Bride’s Town)</strong> — Placeholder Muhurtham Mandapam</span>
+              </p>
+              <p class="text-sm text-espresso-700">
+                Auspicious morning wedding rituals, sacred vows, and traditional wedding feast.
+              </p>
+            </div>
+            <div class="shrink-0 pt-1">
+              <a href="https://maps.google.com/?q=TN+Brides+Town+Marriage+Mandapam"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl border-2 border-maroon-800 bg-ivory-100 px-4 py-2.5 text-sm font-bold text-maroon-900 transition hover:bg-maroon-800 hover:text-ivory-50">
+                <svg aria-hidden="true" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>
+                </svg>
+                <span>Google Maps Venue</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Event Card 3: Feb 13 Evening -->
+        <article class="rounded-2xl border border-gold-400/50 bg-ivory-50 p-5 sm:p-6 shadow-festive relative overflow-hidden">
+          <div class="absolute inset-y-0 left-0 w-1.5 bg-gold-500" aria-hidden="true"></div>
+          <div class="pl-2 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center rounded-md bg-maroon-800 px-2.5 py-1 text-xs font-bold tracking-wide text-ivory-50">
+                  Feb 13, 2027 • Evening
+                </span>
+                <span class="inline-flex items-center gap-1 rounded-md border border-gold-500/40 bg-gold-100 px-2.5 py-1 text-xs font-semibold text-maroon-900">
+                  <span aria-hidden="true">🎶</span> Dress Code: Evening Festive / Cocktail Ethnic
+                </span>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-maroon-900">
+                Reception &amp; Musical Performance
+              </h3>
+              <p class="text-sm font-medium text-espresso-700 flex items-center gap-1.5">
+                <svg aria-hidden="true" class="h-4 w-4 text-terracotta-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span><strong>MDU (Groom’s Town)</strong> — Placeholder Grand Reception Hall</span>
+              </p>
+              <p class="text-sm text-espresso-700">
+                An evening of music, blessings, and dinner in Madurai celebrating the newlyweds.
+              </p>
+            </div>
+            <div class="shrink-0 pt-1">
+              <a href="https://maps.google.com/?q=Madurai+Grooms+Town+Reception+Hall"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-xl border-2 border-maroon-800 bg-ivory-100 px-4 py-2.5 text-sm font-bold text-maroon-900 transition hover:bg-maroon-800 hover:text-ivory-50">
+                <svg aria-hidden="true" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>
+                </svg>
+                <span>Google Maps Venue</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== RSVP SECTION ==================== -->
+    <section id="rsvp-section" aria-labelledby="rsvp-heading" class="scroll-mt-6">
+      <div class="rounded-3xl border border-gold-400/60 bg-ivory-50 p-5 sm:p-8 shadow-festive">
+        <div class="border-b border-ivory-300 pb-5">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-600">Kindly Respond</p>
+          <h2 id="rsvp-heading" class="mt-1 font-display text-3xl font-bold text-maroon-900 sm:text-4xl">
+            Wedding RSVP &amp; Travel Logistics
+          </h2>
+          <p class="mt-2 text-sm text-espresso-700">
+            Please let us know which celebrations you will attend so we can arrange hospitality, rooms, and venue shuttles comfortably.
+            <span class="block mt-1 font-medium text-maroon-900">Fields marked with <span aria-hidden="true" class="text-terracotta-600">*</span> are required.</span>
+          </p>
+        </div>
+
+        <!-- Submission Error Banner (hidden by default) -->
+        <div id="submit-error-banner" role="alert" class="mt-6 hidden rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-900">
+          <p class="font-bold">Could not send your RSVP right now.</p>
+          <p id="submit-error-text" class="mt-1">Please check your internet connection and try again.</p>
+        </div>
+
+        <!-- ==================== RSVP FORM ==================== -->
+        <form id="rsvp-form" novalidate class="mt-6 space-y-8" aria-labelledby="rsvp-heading">
+
+          <!-- 1. Guest Details -->
+          <div class="space-y-5">
+            <h3 class="font-display text-2xl font-bold text-maroon-900 flex items-center gap-2">
+              <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-maroon-800 text-xs font-sans font-bold text-ivory-50">1</span>
+              <span>Guest Details</span>
+            </h3>
+
+            <!-- fullName -->
+            <div>
+              <label for="fullName" class="block text-sm font-bold text-espresso-900">
+                Full Name <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                autocomplete="name"
+                enterkeyhint="next"
+                placeholder="e.g., Priya Ramanathan"
+                data-error="fullName-error"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+              >
+              <div id="fullName-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please enter your full name.</span>
+              </div>
+            </div>
+
+            <!-- whatsapp -->
+            <div>
+              <label for="whatsapp" class="block text-sm font-bold text-espresso-900">
+                WhatsApp Number (with country code) <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </label>
+              <span id="whatsapp-hint" class="mt-0.5 block text-xs text-espresso-700">
+                Include country code starting with +, e.g., +91 98765 43210 or +1 415 555 0199. Used to identify your RSVP if you update later.
+              </span>
+              <input
+                type="tel"
+                id="whatsapp"
+                name="whatsapp"
+                required
+                autocomplete="tel"
+                inputmode="tel"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="next"
+                pattern="^\+\s*\d[\d\s\-\(\)]{6,18}$"
+                placeholder="+91 98765 43210"
+                aria-describedby="whatsapp-hint"
+                data-error="whatsapp-error"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+              >
+              <div id="whatsapp-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Enter a valid WhatsApp number with country code (e.g., +91 98765 43210).</span>
+              </div>
+            </div>
+
+            <!-- Party size grid -->
+            <div class="grid gap-5 sm:grid-cols-2">
+              <!-- adults -->
+              <div>
+                <label for="adults" class="block text-sm font-bold text-espresso-900">
+                  Number of Adults <span aria-hidden="true" class="text-terracotta-600">*</span>
+                </label>
+                <span id="adults-hint" class="mt-0.5 block text-xs text-espresso-700">
+                  Minimum 1 adult (12+ years).
+                </span>
+                <input
+                  type="number"
+                  id="adults"
+                  name="adults"
+                  required
+                  min="1"
+                  max="30"
+                  value="1"
+                  inputmode="numeric"
+                  enterkeyhint="next"
+                  aria-describedby="adults-hint"
+                  data-error="adults-error"
+                  class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900"
+                >
+                <div id="adults-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠️</span>
+                  <span>Please enter at least 1 adult.</span>
+                </div>
+              </div>
+
+              <!-- children -->
+              <div>
+                <label for="children" class="block text-sm font-bold text-espresso-900">
+                  Children (count &amp; ages) <span class="font-normal text-espresso-700">(optional)</span>
+                </label>
+                <span id="children-hint" class="mt-0.5 block text-xs text-espresso-700">
+                  Leave blank if none.
+                </span>
+                <input
+                  type="text"
+                  id="children"
+                  name="children"
+                  enterkeyhint="next"
+                  placeholder="e.g., 2 (ages 4 & 8)"
+                  aria-describedby="children-hint"
+                  class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+                >
+              </div>
+            </div>
+
+            <!-- notes -->
+            <div>
+              <label for="notes" class="block text-sm font-bold text-espresso-900">
+                Dietary / Elderly / Mobility Notes <span class="font-normal text-espresso-700">(optional)</span>
+              </label>
+              <span id="notes-hint" class="mt-0.5 block text-xs text-espresso-700">
+                E.g., Jain / allergen notes, ground-floor room preference, wheelchair access.
+              </span>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                placeholder="Any special requests or accessibility needs..."
+                aria-describedby="notes-hint"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- 2. Events Attending -->
+          <fieldset id="events-fieldset" class="rounded-2xl border border-ivory-300 bg-ivory-100/70 p-4 sm:p-5 space-y-3">
+            <legend class="px-2 font-display text-2xl font-bold text-maroon-900 flex items-center gap-2">
+              <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-maroon-800 text-xs font-sans font-bold text-ivory-50">2</span>
+              <span>Events You Will Attend <span aria-hidden="true" class="text-terracotta-600">*</span></span>
+            </legend>
+            <p class="text-xs text-espresso-700">Select at least one event. Logistics sections below appear based on your selection.</p>
+
+            <div class="space-y-3 pt-1">
+              <label for="attendingTnFeb10" class="choice-tile flex cursor-pointer items-start gap-3.5 rounded-xl p-3.5 sm:p-4">
+                <input type="checkbox" id="attendingTnFeb10" name="attendingTnFeb10" class="mt-0.5">
+                <span class="flex-1">
+                  <span class="block text-sm sm:text-base font-bold text-maroon-900">
+                    Feb 10, 2027 (Evening) — Groom’s Arrival &amp; Reception
+                  </span>
+                  <span class="block text-xs text-espresso-700 mt-0.5">TN (Bride’s Town)</span>
+                </span>
+              </label>
+
+              <label for="attendingTnFeb11" class="choice-tile flex cursor-pointer items-start gap-3.5 rounded-xl p-3.5 sm:p-4">
+                <input type="checkbox" id="attendingTnFeb11" name="attendingTnFeb11" class="mt-0.5">
+                <span class="flex-1">
+                  <span class="block text-sm sm:text-base font-bold text-maroon-900">
+                    Feb 11, 2027 (Morning) — Marriage Ceremony
+                  </span>
+                  <span class="block text-xs text-espresso-700 mt-0.5">TN (Bride’s Town)</span>
+                </span>
+              </label>
+
+              <label for="attendingMduFeb13" class="choice-tile flex cursor-pointer items-start gap-3.5 rounded-xl p-3.5 sm:p-4">
+                <input type="checkbox" id="attendingMduFeb13" name="attendingMduFeb13" class="mt-0.5">
+                <span class="flex-1">
+                  <span class="block text-sm sm:text-base font-bold text-maroon-900">
+                    Feb 13, 2027 (Evening) — Reception &amp; Musical Performance
+                  </span>
+                  <span class="block text-xs text-espresso-700 mt-0.5">MDU (Groom’s Town)</span>
+                </span>
+              </label>
+            </div>
+
+            <div id="events-error" class="hidden items-center gap-1.5 text-sm font-semibold text-red-700 pt-1">
+              <span role="img" aria-label="Error">⚠️</span>
+              <span>Please select at least one event you plan to attend.</span>
+            </div>
+          </fieldset>
+
+          <!-- 3. TN Logistics (Conditional: attendingTnFeb10 OR attendingTnFeb11) -->
+          <section id="tn-logistics-section" hidden aria-labelledby="tn-logistics-heading" class="rounded-2xl border-2 border-gold-400/70 bg-ivory-50 p-4 sm:p-6 space-y-6">
+            <div class="border-b border-ivory-300 pb-3">
+              <span class="inline-block rounded bg-terracotta-500/15 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-terracotta-700">
+                Bride’s Town
+              </span>
+              <h3 id="tn-logistics-heading" class="mt-1 font-display text-2xl font-bold text-maroon-900">
+                TN Logistics (Feb 10–11)
+              </h3>
+            </div>
+
+            <!-- tnStayNeeded -->
+            <fieldset class="space-y-3">
+              <legend class="text-sm font-bold text-espresso-900">
+                Do you need accommodation arranged in TN? <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </legend>
+              <div class="grid grid-cols-2 gap-3">
+                <label for="tnStayYes" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="tnStayYes" name="tnStayNeeded" value="Yes" required data-error="tnStayNeeded-error">
+                  <span>Yes</span>
+                </label>
+                <label for="tnStayNo" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="tnStayNo" name="tnStayNeeded" value="No" required data-error="tnStayNeeded-error">
+                  <span>No</span>
+                </label>
+              </div>
+              <div id="tnStayNeeded-error" class="hidden items-center gap-1.5 text-sm font-medium text-red-700">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please select whether you need accommodation in TN.</span>
+              </div>
+            </fieldset>
+
+            <!-- TN Stay = Yes sub-fields -->
+            <div id="tn-stay-yes-fields" hidden class="space-y-4 rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <div>
+                <label for="tnRooms" class="block text-sm font-bold text-espresso-900">
+                  Number of Rooms Needed (TN) <span aria-hidden="true" class="text-terracotta-600">*</span>
+                </label>
+                <input
+                  type="number"
+                  id="tnRooms"
+                  name="tnRooms"
+                  min="1"
+                  max="20"
+                  inputmode="numeric"
+                  placeholder="e.g., 1"
+                  data-error="tnRooms-error"
+                  class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900"
+                >
+                <div id="tnRooms-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠️</span>
+                  <span>Please enter the number of rooms needed (at least 1).</span>
+                </div>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="tnCheckIn" class="block text-sm font-bold text-espresso-900">
+                    TN Check-In Date &amp; Time <span aria-hidden="true" class="text-terracotta-600">*</span>
+                  </label>
+                  <input
+                    type="datetime-local"
+                    id="tnCheckIn"
+                    name="tnCheckIn"
+                    data-error="tnCheckIn-error"
+                    class="form-control mt-1.5 w-full rounded-xl px-3.5 py-3 text-espresso-900"
+                  >
+                  <div id="tnCheckIn-error" class="error-msg">
+                    <span role="img" aria-label="Error">⚠️</span>
+                    <span>Please select your TN check-in date and time.</span>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="tnCheckOut" class="block text-sm font-bold text-espresso-900">
+                    TN Check-Out Date &amp; Time <span aria-hidden="true" class="text-terracotta-600">*</span>
+                  </label>
+                  <input
+                    type="datetime-local"
+                    id="tnCheckOut"
+                    name="tnCheckOut"
+                    data-error="tnCheckOut-error"
+                    class="form-control mt-1.5 w-full rounded-xl px-3.5 py-3 text-espresso-900"
+                  >
+                  <div id="tnCheckOut-error" class="error-msg">
+                    <span role="img" aria-label="Error">⚠️</span>
+                    <span id="tnCheckOut-error-text">Please select a TN check-out date and time after check-in.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TN Stay = No sub-field -->
+            <div id="tn-stay-no-fields" hidden class="rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <label for="tnSelfBookedHotel" class="block text-sm font-bold text-espresso-900">
+                Your Self-Booked Hotel / Area in TN <span class="font-normal text-espresso-700">(optional)</span>
+              </label>
+              <span id="tnSelfBookedHotel-hint" class="mt-0.5 block text-xs text-espresso-700">
+                Helps us coordinate local venue shuttle pickups if needed.
+              </span>
+              <input
+                type="text"
+                id="tnSelfBookedHotel"
+                name="tnSelfBookedHotel"
+                placeholder="e.g., Hotel Annamalai / Town Center"
+                aria-describedby="tnSelfBookedHotel-hint"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+              >
+            </div>
+
+            <!-- tnTransportNeeded -->
+            <fieldset class="space-y-3 pt-2 border-t border-ivory-300">
+              <legend class="text-sm font-bold text-espresso-900">
+                Do you need local transport in TN (stay ↔ venue commute only)? <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </legend>
+              <div class="grid grid-cols-2 gap-3">
+                <label for="tnTransportYes" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="tnTransportYes" name="tnTransportNeeded" value="Yes" required data-error="tnTransportNeeded-error">
+                  <span>Yes</span>
+                </label>
+                <label for="tnTransportNo" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="tnTransportNo" name="tnTransportNeeded" value="No" required data-error="tnTransportNeeded-error">
+                  <span>No</span>
+                </label>
+              </div>
+              <div id="tnTransportNeeded-error" class="hidden items-center gap-1.5 text-sm font-medium text-red-700">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please select whether you need stay ↔ venue commute in TN.</span>
+              </div>
+            </fieldset>
+
+            <!-- TN Transport = Yes sub-fields -->
+            <div id="tn-transport-yes-fields" hidden class="space-y-4 rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <fieldset id="tn-transport-events-fieldset" class="space-y-2.5">
+                <legend class="text-sm font-bold text-espresso-900">
+                  Which TN events need commute? <span aria-hidden="true" class="text-terracotta-600">*</span>
+                </legend>
+                <div class="grid gap-3 sm:grid-cols-2">
+                  <label for="tnTransportFeb10" class="choice-tile flex cursor-pointer items-center gap-3 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                    <input type="checkbox" id="tnTransportFeb10" name="tnTransportEvents" value="Feb 10 Eve">
+                    <span>Feb 10 Eve</span>
+                  </label>
+                  <label for="tnTransportFeb11" class="choice-tile flex cursor-pointer items-center gap-3 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                    <input type="checkbox" id="tnTransportFeb11" name="tnTransportEvents" value="Feb 11 Morn">
+                    <span>Feb 11 Morn</span>
+                  </label>
+                </div>
+                <div id="tnTransportEvents-error" class="hidden items-center gap-1.5 text-sm font-medium text-red-700">
+                  <span role="img" aria-label="Error">⚠️</span>
+                  <span>Please select at least one TN event for commute.</span>
+                </div>
+              </fieldset>
+
+              <div>
+                <label for="tnSeats" class="block text-sm font-bold text-espresso-900">
+                  Seats Needed (TN Commute) <span aria-hidden="true" class="text-terracotta-600">*</span>
+                </label>
+                <input
+                  type="number"
+                  id="tnSeats"
+                  name="tnSeats"
+                  min="1"
+                  max="30"
+                  inputmode="numeric"
+                  placeholder="e.g., 2"
+                  data-error="tnSeats-error"
+                  class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900"
+                >
+                <div id="tnSeats-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠️</span>
+                  <span>Please enter the number of seats needed (at least 1).</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 4. MDU Logistics (Conditional: attendingMduFeb13) -->
+          <section id="mdu-logistics-section" hidden aria-labelledby="mdu-logistics-heading" class="rounded-2xl border-2 border-gold-400/70 bg-ivory-50 p-4 sm:p-6 space-y-6">
+            <div class="border-b border-ivory-300 pb-3">
+              <span class="inline-block rounded bg-gold-200 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-maroon-900">
+                Groom’s Town
+              </span>
+              <h3 id="mdu-logistics-heading" class="mt-1 font-display text-2xl font-bold text-maroon-900">
+                MDU Logistics (Feb 13)
+              </h3>
+            </div>
+
+            <!-- mduStayNeeded -->
+            <fieldset class="space-y-3">
+              <legend class="text-sm font-bold text-espresso-900">
+                Do you need accommodation arranged in MDU? <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </legend>
+              <div class="grid grid-cols-2 gap-3">
+                <label for="mduStayYes" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="mduStayYes" name="mduStayNeeded" value="Yes" required data-error="mduStayNeeded-error">
+                  <span>Yes</span>
+                </label>
+                <label for="mduStayNo" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="mduStayNo" name="mduStayNeeded" value="No" required data-error="mduStayNeeded-error">
+                  <span>No</span>
+                </label>
+              </div>
+              <div id="mduStayNeeded-error" class="hidden items-center gap-1.5 text-sm font-medium text-red-700">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please select whether you need accommodation in MDU.</span>
+              </div>
+            </fieldset>
+
+            <!-- MDU Stay = Yes sub-fields -->
+            <div id="mdu-stay-yes-fields" hidden class="space-y-4 rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <div>
+                <label for="mduRooms" class="block text-sm font-bold text-espresso-900">
+                  Number of Rooms Needed (MDU) <span aria-hidden="true" class="text-terracotta-600">*</span>
+                </label>
+                <input
+                  type="number"
+                  id="mduRooms"
+                  name="mduRooms"
+                  min="1"
+                  max="20"
+                  inputmode="numeric"
+                  placeholder="e.g., 1"
+                  data-error="mduRooms-error"
+                  class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900"
+                >
+                <div id="mduRooms-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠️</span>
+                  <span>Please enter the number of rooms needed (at least 1).</span>
+                </div>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="mduCheckIn" class="block text-sm font-bold text-espresso-900">
+                    MDU Check-In Date &amp; Time <span aria-hidden="true" class="text-terracotta-600">*</span>
+                  </label>
+                  <input
+                    type="datetime-local"
+                    id="mduCheckIn"
+                    name="mduCheckIn"
+                    data-error="mduCheckIn-error"
+                    class="form-control mt-1.5 w-full rounded-xl px-3.5 py-3 text-espresso-900"
+                  >
+                  <div id="mduCheckIn-error" class="error-msg">
+                    <span role="img" aria-label="Error">⚠️</span>
+                    <span>Please select your MDU check-in date and time.</span>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="mduCheckOut" class="block text-sm font-bold text-espresso-900">
+                    MDU Check-Out Date &amp; Time <span aria-hidden="true" class="text-terracotta-600">*</span>
+                  </label>
+                  <input
+                    type="datetime-local"
+                    id="mduCheckOut"
+                    name="mduCheckOut"
+                    data-error="mduCheckOut-error"
+                    class="form-control mt-1.5 w-full rounded-xl px-3.5 py-3 text-espresso-900"
+                  >
+                  <div id="mduCheckOut-error" class="error-msg">
+                    <span role="img" aria-label="Error">⚠️</span>
+                    <span id="mduCheckOut-error-text">Please select an MDU check-out date and time after check-in.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- MDU Stay = No sub-field -->
+            <div id="mdu-stay-no-fields" hidden class="rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <label for="mduSelfBookedHotel" class="block text-sm font-bold text-espresso-900">
+                Your Self-Booked Hotel / Area in MDU <span class="font-normal text-espresso-700">(optional)</span>
+              </label>
+              <span id="mduSelfBookedHotel-hint" class="mt-0.5 block text-xs text-espresso-700">
+                Helps us coordinate local venue shuttle pickups if needed.
+              </span>
+              <input
+                type="text"
+                id="mduSelfBookedHotel"
+                name="mduSelfBookedHotel"
+                placeholder="e.g., Heritage Madurai / KK Nagar"
+                aria-describedby="mduSelfBookedHotel-hint"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900 placeholder:text-espresso-700/50"
+              >
+            </div>
+
+            <!-- mduTransportNeeded -->
+            <fieldset class="space-y-3 pt-2 border-t border-ivory-300">
+              <legend class="text-sm font-bold text-espresso-900">
+                Do you need local transport in MDU (stay ↔ venue commute only)? <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </legend>
+              <div class="grid grid-cols-2 gap-3">
+                <label for="mduTransportYes" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="mduTransportYes" name="mduTransportNeeded" value="Yes" required data-error="mduTransportNeeded-error">
+                  <span>Yes</span>
+                </label>
+                <label for="mduTransportNo" class="choice-tile flex cursor-pointer items-center justify-center gap-2.5 rounded-xl px-4 py-3 font-semibold text-espresso-900">
+                  <input type="radio" id="mduTransportNo" name="mduTransportNeeded" value="No" required data-error="mduTransportNeeded-error">
+                  <span>No</span>
+                </label>
+              </div>
+              <div id="mduTransportNeeded-error" class="hidden items-center gap-1.5 text-sm font-medium text-red-700">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please select whether you need stay ↔ venue commute in MDU.</span>
+              </div>
+            </fieldset>
+
+            <!-- MDU Transport = Yes sub-field -->
+            <div id="mdu-transport-yes-fields" hidden class="rounded-xl bg-ivory-100 p-4 border border-ivory-300">
+              <label for="mduSeats" class="block text-sm font-bold text-espresso-900">
+                Seats Needed (MDU Commute) <span aria-hidden="true" class="text-terracotta-600">*</span>
+              </label>
+              <input
+                type="number"
+                id="mduSeats"
+                name="mduSeats"
+                min="1"
+                max="30"
+                inputmode="numeric"
+                placeholder="e.g., 2"
+                data-error="mduSeats-error"
+                class="form-control mt-1.5 w-full rounded-xl px-4 py-3 text-espresso-900"
+              >
+              <div id="mduSeats-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠️</span>
+                <span>Please enter the number of seats needed (at least 1).</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button
+              type="submit"
+              id="submit-btn"
+              class="inline-flex min-h-[54px] w-full items-center justify-center gap-2.5 rounded-xl bg-maroon-800 px-6 py-3.5 text-base font-bold text-ivory-50 shadow-md transition hover:bg-maroon-900 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-70"
+            >
+              <svg id="submit-spinner" class="hidden h-5 w-5 animate-spin text-gold-200" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+              </svg>
+              <span id="submit-btn-label">Confirm &amp; Send RSVP</span>
+            </button>
+            <p class="mt-3 text-center text-xs text-espresso-700">
+              Re-submit with the same WhatsApp number anytime to update your response.
+            </p>
+          </div>
+        </form>
+
+        <!-- ==================== CONFIRMATION CARD ==================== -->
+        <div id="confirmation-card" hidden class="mt-6 space-y-6">
+          <div class="rounded-2xl border-2 border-gold-400 bg-gradient-to-b from-gold-100/70 to-ivory-50 p-5 sm:p-7 text-center">
+            <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-maroon-800 text-gold-200 shadow-sm" aria-hidden="true">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+            </div>
+            <h3 id="confirmation-heading" tabindex="-1" class="mt-4 font-display text-3xl font-bold text-maroon-900 focus:outline-none">
+              Thank You — RSVP Received!
+            </h3>
+            <p class="mt-2 text-sm sm:text-base text-espresso-700">
+              We cannot wait to celebrate with you. Here is a summary of your response.
+            </p>
+          </div>
+
+          <!-- Summary Details -->
+          <div class="rounded-2xl border border-ivory-300 bg-ivory-100/70 p-5 sm:p-6">
+            <h4 class="font-display text-xl font-bold text-maroon-900 border-b border-ivory-300 pb-2">
+              RSVP Summary
+            </h4>
+            <dl id="rsvp-summary-list" class="mt-4 divide-y divide-ivory-300/70 text-sm"></dl>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <button
+              type="button"
+              id="download-ics-btn"
+              class="inline-flex min-h-[52px] flex-1 items-center justify-center gap-2 rounded-xl bg-maroon-800 px-5 py-3 text-sm sm:text-base font-bold text-ivory-50 shadow-sm transition hover:bg-maroon-900"
+            >
+              <svg aria-hidden="true" class="h-5 w-5 text-gold-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16l2 2 2-2"/>
+              </svg>
+              <span>Download Calendar (.ics)</span>
+            </button>
+
+            <button
+              type="button"
+              id="edit-rsvp-btn"
+              class="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-maroon-800 bg-ivory-50 px-5 py-3 text-sm sm:text-base font-bold text-maroon-900 transition hover:bg-ivory-200"
+            >
+              <span>Update Response</span>
+            </button>
+          </div>
+
+          <div class="rounded-xl border border-gold-400/60 bg-gold-100/60 p-4 text-center text-sm font-medium text-maroon-900">
+            Re-submit with the same WhatsApp number anytime to update your response.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ivory-300 bg-ivory-200/50 py-8 text-center text-xs text-espresso-700">
+    <p>With love &amp; warm regards from both families • February 2027</p>
+  </footer>
+
+  <!-- ==================== SCRIPT ==================== -->
+  <script>
+    const SCRIPT_URL = "PASTE_GOOGLE_APPS_SCRIPT_URL_HERE";
+
+    (() => {
+      const form = document.getElementById('rsvp-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const submitBtnLabel = document.getElementById('submit-btn-label');
+      const submitSpinner = document.getElementById('submit-spinner');
+      const submitErrorBanner = document.getElementById('submit-error-banner');
+      const submitErrorText = document.getElementById('submit-error-text');
+      const confirmationCard = document.getElementById('confirmation-card');
+      const confirmationHeading = document.getElementById('confirmation-heading');
+      const summaryList = document.getElementById('rsvp-summary-list');
+      const downloadIcsBtn = document.getElementById('download-ics-btn');
+      const editRsvpBtn = document.getElementById('edit-rsvp-btn');
+
+      // Event checkboxes & fieldset
+      const cbTnFeb10 = document.getElementById('attendingTnFeb10');
+      const cbTnFeb11 = document.getElementById('attendingTnFeb11');
+      const cbMduFeb13 = document.getElementById('attendingMduFeb13');
+      const eventsFieldset = document.getElementById('events-fieldset');
+      const eventsError = document.getElementById('events-error');
+
+      // TN sections & fields
+      const tnSection = document.getElementById('tn-logistics-section');
+      const tnStayYesFields = document.getElementById('tn-stay-yes-fields');
+      const tnStayNoFields = document.getElementById('tn-stay-no-fields');
+      const tnTransportYesFields = document.getElementById('tn-transport-yes-fields');
+      const tnTransportEventsFieldset = document.getElementById('tn-transport-events-fieldset');
+      const tnTransportEventsError = document.getElementById('tnTransportEvents-error');
+      const tnRooms = document.getElementById('tnRooms');
+      const tnCheckIn = document.getElementById('tnCheckIn');
+      const tnCheckOut = document.getElementById('tnCheckOut');
+      const tnCheckOutErrorText = document.getElementById('tnCheckOut-error-text');
+      const tnSelfBookedHotel = document.getElementById('tnSelfBookedHotel');
+      const tnSeats = document.getElementById('tnSeats');
+
+      // MDU sections & fields
+      const mduSection = document.getElementById('mdu-logistics-section');
+      const mduStayYesFields = document.getElementById('mdu-stay-yes-fields');
+      const mduStayNoFields = document.getElementById('mdu-stay-no-fields');
+      const mduTransportYesFields = document.getElementById('mdu-transport-yes-fields');
+      const mduRooms = document.getElementById('mduRooms');
+      const mduCheckIn = document.getElementById('mduCheckIn');
+      const mduCheckOut = document.getElementById('mduCheckOut');
+      const mduCheckOutErrorText = document.getElementById('mduCheckOut-error-text');
+      const mduSelfBookedHotel = document.getElementById('mduSelfBookedHotel');
+      const mduSeats = document.getElementById('mduSeats');
+
+      let isSubmitting = false;
+      let lastSubmittedPayload = null;
+
+      // ---------- Accessible ARIA & Fallback Sync (modern-web-guidance) ----------
+      const linkError = (el, shown) => {
+        const errorId = el.dataset.error;
+        if (!errorId) return;
+        const ids = (el.getAttribute('aria-describedby') || '')
+          .split(/\s+/)
+          .filter((id) => id && id !== errorId);
+        if (shown) ids.push(errorId);
+        if (ids.length) el.setAttribute('aria-describedby', ids.join(' '));
+        else el.removeAttribute('aria-describedby');
+      };
+
+      const announcer = document.createElement('div');
+      announcer.setAttribute('aria-live', 'polite');
+      announcer.classList.add('visually-hidden');
+      document.body.append(announcer);
+      let announceTimer;
+      let announcedField;
+
+      const spokenText = (node) => {
+        const copy = node.cloneNode(true);
+        copy.querySelectorAll('[aria-hidden="true"]').forEach((n) => n.remove());
+        copy.querySelectorAll('[role="img"][aria-label]').forEach((n) => {
+          n.replaceWith(`${n.getAttribute('aria-label')}: `);
+        });
+        return copy.textContent.replace(/\s+/g, ' ').trim();
+      };
+
+      const announceError = (el) => {
+        const error = document.getElementById(el.dataset.error);
+        if (!error) return;
+        const label = el.labels?.[0] ? `${spokenText(el.labels[0])}: ` : '';
+        clearTimeout(announceTimer);
+        announcer.textContent = '';
+        announcedField = el;
+        announceTimer = setTimeout(() => {
+          announcer.textContent = label + spokenText(error);
+        }, 500);
+      };
+
+      const supportsUserInvalid = CSS.supports('selector(:user-invalid)');
+      const dirtyState = new WeakMap();
+      const flagged = new WeakSet();
+      const announced = new WeakSet();
+
+      const syncAria = (el, announce = false) => {
+        if (!el.matches?.('input, select, textarea')) return;
+        const invalid = supportsUserInvalid
+          ? el.matches(':user-invalid') || el.classList.contains('user-invalid-fallback')
+          : el.classList.contains('user-invalid-fallback');
+
+        if (invalid) {
+          if (announce && !announced.has(el)) {
+            announceError(el);
+            announced.add(el);
+          }
+          el.setAttribute('aria-invalid', 'true');
+          linkError(el, true);
+          flagged.add(el);
+        } else if (flagged.has(el) || el.getAttribute('aria-invalid') !== 'true') {
+          el.setAttribute('aria-invalid', 'false');
+          linkError(el, false);
+          flagged.delete(el);
+          announced.delete(el);
+          if (announcedField === el) {
+            clearTimeout(announceTimer);
+            announcer.textContent = '';
+          }
+        }
+      };
+
+      const updateFallback = (input) => {
+        if (!input.checkValidity) return;
+        const isValid = input.validity.valid;
+        input.classList.toggle('user-invalid-fallback', !isValid);
+        input.classList.toggle('user-valid-fallback', isValid);
+      };
+
+      const handleControlInteraction = (event) => {
+        const input = event.target;
+        if (!input.checkValidity) return;
+
+        // On submit attempt, checkValidity() fires 'invalid' on failing fields (even untouched ones
+        // under novalidate). Explicitly flag them so visual & ARIA feedback appear immediately.
+        if (event.type === 'invalid') {
+          dirtyState.set(input, { hasInteracted: true, hasBlurred: true });
+          updateFallback(input);
+          return;
+        }
+
+        if (event.type === 'input' || event.type === 'change') {
+          const state = dirtyState.get(input) || { hasInteracted: false, hasBlurred: false };
+          state.hasInteracted = true;
+          dirtyState.set(input, state);
+          if (state.hasBlurred || input.classList.contains('user-invalid-fallback')) {
+            updateFallback(input);
+          }
+        } else if (event.type === 'blur') {
+          const state = dirtyState.get(input) || { hasInteracted: false, hasBlurred: false };
+          state.hasBlurred = true;
+          dirtyState.set(input, state);
+          if (state.hasInteracted) {
+            updateFallback(input);
+          }
+        }
+      };
+
+      form.addEventListener('blur', handleControlInteraction, true);
+      form.addEventListener('input', handleControlInteraction);
+      form.addEventListener('change', handleControlInteraction);
+      form.addEventListener('invalid', handleControlInteraction, true);
+
+      form.querySelectorAll('input, select, textarea').forEach((el) => syncAria(el));
+      form.addEventListener('blur', (e) => syncAria(e.target, true), true);
+      form.addEventListener('input', (e) => {
+        if (e.target.hasAttribute('aria-invalid')) syncAria(e.target);
+      });
+      form.addEventListener('change', (e) => syncAria(e.target, true), true);
+      form.addEventListener('invalid', (e) => {
+        announced.add(e.target);
+        syncAria(e.target);
+      }, true);
+
+      // ---------- Helper: Toggle visibility & disabled state cleanly ----------
+      function setContainerActive(container, isActive, requiredInputs = []) {
+        container.hidden = !isActive;
+        container.querySelectorAll('input, select, textarea').forEach((el) => {
+          el.disabled = !isActive;
+          if (!isActive) {
+            el.setCustomValidity('');
+            el.classList.remove('user-invalid-fallback', 'user-valid-fallback');
+            syncAria(el);
+          }
+        });
+        requiredInputs.forEach((el) => {
+          el.required = isActive;
+        });
+      }
+
+      function getCheckedRadioValue(name) {
+        const checked = form.querySelector(`input[name="${name}"]:checked:not(:disabled)`);
+        return checked ? checked.value : '';
+      }
+
+      // ---------- Conditional Logic Controller ----------
+      function updateConditionalSections() {
+        const attendingTn = cbTnFeb10.checked || cbTnFeb11.checked;
+        const attendingMdu = cbMduFeb13.checked;
+
+        // TN Logistics
+        setContainerActive(tnSection, attendingTn);
+        if (attendingTn) {
+          const tnStay = getCheckedRadioValue('tnStayNeeded');
+          setContainerActive(tnStayYesFields, tnStay === 'Yes', [tnRooms, tnCheckIn, tnCheckOut]);
+          setContainerActive(tnStayNoFields, tnStay === 'No', []);
+
+          const tnTransport = getCheckedRadioValue('tnTransportNeeded');
+          setContainerActive(tnTransportYesFields, tnTransport === 'Yes', [tnSeats]);
+        }
+
+        // MDU Logistics
+        setContainerActive(mduSection, attendingMdu);
+        if (attendingMdu) {
+          const mduStay = getCheckedRadioValue('mduStayNeeded');
+          setContainerActive(mduStayYesFields, mduStay === 'Yes', [mduRooms, mduCheckIn, mduCheckOut]);
+          setContainerActive(mduStayNoFields, mduStay === 'No', []);
+
+          const mduTransport = getCheckedRadioValue('mduTransportNeeded');
+          setContainerActive(mduTransportYesFields, mduTransport === 'Yes', [mduSeats]);
+        }
+      }
+
+      // Clear radio group error message once a choice is made
+      function updateRadioGroupFeedback(name, errorId, forceShow = false) {
+        const radios = Array.from(form.querySelectorAll(`input[name="${name}"]:not(:disabled)`));
+        const errorEl = document.getElementById(errorId);
+        if (!radios.length || !errorEl) return true;
+        const hasChecked = radios.some((r) => r.checked);
+        const showErr = !hasChecked && forceShow;
+        errorEl.classList.toggle('hidden', !showErr);
+        errorEl.classList.toggle('flex', showErr);
+        return hasChecked;
+      }
+
+      // Validate at least one event selected
+      function validateEventsGroup(forceShow = false) {
+        const valid = cbTnFeb10.checked || cbTnFeb11.checked || cbMduFeb13.checked;
+        const showErr = !valid && forceShow;
+        eventsFieldset.classList.toggle('fieldset-invalid', showErr);
+        eventsError.classList.toggle('hidden', !showErr);
+        eventsError.classList.toggle('flex', showErr);
+        return valid;
+      }
+
+      // Validate at least one TN transport event selected when TN transport = Yes
+      function validateTnTransportEvents(forceShow = false) {
+        const tnTransport = getCheckedRadioValue('tnTransportNeeded');
+        if (tnSection.hidden || tnTransport !== 'Yes') {
+          tnTransportEventsFieldset.classList.remove('fieldset-invalid');
+          tnTransportEventsError.classList.add('hidden');
+          tnTransportEventsError.classList.remove('flex');
+          return true;
+        }
+        const checked = form.querySelectorAll('input[name="tnTransportEvents"]:checked:not(:disabled)');
+        const valid = checked.length > 0;
+        const showErr = !valid && forceShow;
+        tnTransportEventsFieldset.classList.toggle('fieldset-invalid', showErr);
+        tnTransportEventsError.classList.toggle('hidden', !showErr);
+        tnTransportEventsError.classList.toggle('flex', showErr);
+        return valid;
+      }
+
+      // Validate check-out > check-in
+      function validateDatePair(checkInEl, checkOutEl, errorTextEl, labelPrefix) {
+        checkOutEl.setCustomValidity('');
+        if (checkInEl.disabled || checkOutEl.disabled) return true;
+        if (checkInEl.value && checkOutEl.value) {
+          if (new Date(checkOutEl.value) <= new Date(checkInEl.value)) {
+            const msg = `${labelPrefix} check-out must be after check-in.`;
+            checkOutEl.setCustomValidity(msg);
+            errorTextEl.textContent = msg;
+            updateFallback(checkOutEl);
+            syncAria(checkOutEl, true);
+            return false;
+          }
+        }
+        errorTextEl.textContent = `Please select a ${labelPrefix} check-out date and time after check-in.`;
+        if (checkOutEl.classList.contains('user-invalid-fallback') || checkOutEl.value) {
+          updateFallback(checkOutEl);
+        }
+        syncAria(checkOutEl);
+        return true;
+      }
+
+      // Wire listeners for conditional sections & live error clearing
+      [cbTnFeb10, cbTnFeb11, cbMduFeb13].forEach((cb) => {
+        cb.addEventListener('change', () => {
+          updateConditionalSections();
+          if (cbTnFeb10.checked || cbTnFeb11.checked || cbMduFeb13.checked) {
+            validateEventsGroup(false);
+          }
+        });
+      });
+
+      form.querySelectorAll('input[name="tnStayNeeded"], input[name="tnTransportNeeded"], input[name="mduStayNeeded"], input[name="mduTransportNeeded"]').forEach((radio) => {
+        radio.addEventListener('change', (e) => {
+          updateConditionalSections();
+          updateRadioGroupFeedback(e.target.name, `${e.target.name}-error`, false);
+        });
+      });
+
+      form.querySelectorAll('input[name="tnTransportEvents"]').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          if (form.querySelectorAll('input[name="tnTransportEvents"]:checked').length > 0) {
+            validateTnTransportEvents(false);
+          }
+        });
+      });
+
+      [tnCheckIn, tnCheckOut].forEach((el) => {
+        el.addEventListener('change', () => validateDatePair(tnCheckIn, tnCheckOut, tnCheckOutErrorText, 'TN'));
+      });
+      [mduCheckIn, mduCheckOut].forEach((el) => {
+        el.addEventListener('change', () => validateDatePair(mduCheckIn, mduCheckOut, mduCheckOutErrorText, 'MDU'));
+      });
+
+      // Initialize state on load
+      updateConditionalSections();
+
+      // ---------- Build Exact Payload ----------
+      function buildPayload() {
+        const attendingTnFeb10 = cbTnFeb10.checked;
+        const attendingTnFeb11 = cbTnFeb11.checked;
+        const attendingMduFeb13 = cbMduFeb13.checked;
+        const attendingTn = attendingTnFeb10 || attendingTnFeb11;
+
+        const tnStayNeeded = attendingTn ? getCheckedRadioValue('tnStayNeeded') : '';
+        const tnTransportNeeded = attendingTn ? getCheckedRadioValue('tnTransportNeeded') : '';
+        const mduStayNeeded = attendingMduFeb13 ? getCheckedRadioValue('mduStayNeeded') : '';
+        const mduTransportNeeded = attendingMduFeb13 ? getCheckedRadioValue('mduTransportNeeded') : '';
+
+        return {
+          fullName: form.fullName.value.trim(),
+          whatsapp: form.whatsapp.value.trim(),
+          adults: Number(form.adults.value),
+          children: form.children.value.trim(),
+          notes: form.notes.value.trim(),
+          attendingTnFeb10,
+          attendingTnFeb11,
+          attendingMduFeb13,
+          tnStayNeeded,
+          tnRooms: attendingTn && tnStayNeeded === 'Yes' ? Number(tnRooms.value) : null,
+          tnCheckIn: attendingTn && tnStayNeeded === 'Yes' ? tnCheckIn.value : '',
+          tnCheckOut: attendingTn && tnStayNeeded === 'Yes' ? tnCheckOut.value : '',
+          tnSelfBookedHotel: attendingTn && tnStayNeeded === 'No' ? tnSelfBookedHotel.value.trim() : '',
+          tnTransportNeeded,
+          tnTransportEvents:
+            attendingTn && tnTransportNeeded === 'Yes'
+              ? Array.from(form.querySelectorAll('input[name="tnTransportEvents"]:checked:not(:disabled)')).map((el) => el.value)
+              : [],
+          tnSeats: attendingTn && tnTransportNeeded === 'Yes' ? Number(tnSeats.value) : null,
+          mduStayNeeded,
+          mduRooms: attendingMduFeb13 && mduStayNeeded === 'Yes' ? Number(mduRooms.value) : null,
+          mduCheckIn: attendingMduFeb13 && mduStayNeeded === 'Yes' ? mduCheckIn.value : '',
+          mduCheckOut: attendingMduFeb13 && mduStayNeeded === 'Yes' ? mduCheckOut.value : '',
+          mduSelfBookedHotel: attendingMduFeb13 && mduStayNeeded === 'No' ? mduSelfBookedHotel.value.trim() : '',
+          mduTransportNeeded,
+          mduSeats: attendingMduFeb13 && mduTransportNeeded === 'Yes' ? Number(mduSeats.value) : null,
+        };
+      }
+
+      // ---------- Validate Entire Form ----------
+      function validateForm() {
+        // Validate date relationships before native checkValidity
+        validateDatePair(tnCheckIn, tnCheckOut, tnCheckOutErrorText, 'TN');
+        validateDatePair(mduCheckIn, mduCheckOut, mduCheckOutErrorText, 'MDU');
+
+        const eventsValid = validateEventsGroup(true);
+        const tnStayRadioValid = tnSection.hidden || updateRadioGroupFeedback('tnStayNeeded', 'tnStayNeeded-error', true);
+        const tnTransRadioValid = tnSection.hidden || updateRadioGroupFeedback('tnTransportNeeded', 'tnTransportNeeded-error', true);
+        const tnTransEventsValid = validateTnTransportEvents(true);
+        const mduStayRadioValid = mduSection.hidden || updateRadioGroupFeedback('mduStayNeeded', 'mduStayNeeded-error', true);
+        const mduTransRadioValid = mduSection.hidden || updateRadioGroupFeedback('mduTransportNeeded', 'mduTransportNeeded-error', true);
+
+        const nativeValid = form.checkValidity();
+
+        if (!nativeValid || !eventsValid || !tnStayRadioValid || !tnTransRadioValid || !tnTransEventsValid || !mduStayRadioValid || !mduTransRadioValid) {
+          // Focus the first failing control in DOM order
+          const invalidCandidates = Array.from(form.querySelectorAll('input:not(:disabled), textarea:not(:disabled)')).filter((el) => {
+            if (!el.checkValidity()) return true;
+            if (!eventsValid && el === cbTnFeb10) return true;
+            if (!tnTransEventsValid && el.id === 'tnTransportFeb10') return true;
+            return false;
+          });
+
+          if (invalidCandidates.length > 0) {
+            invalidCandidates[0].focus();
+            invalidCandidates[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else if (!eventsValid) {
+            cbTnFeb10.focus();
+            eventsFieldset.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          return false;
+        }
+
+        return true;
+      }
+
+      // ---------- Confirmation Summary Rendering ----------
+      function formatDateTime(value) {
+        if (!value) return '—';
+        const d = new Date(value);
+        if (Number.isNaN(d.getTime())) return value;
+        return d.toLocaleString(undefined, {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric',
+          hour: 'numeric',
+          minute: '2-digit',
+        });
+      }
+
+      function addSummaryRow(label, value) {
+        const row = document.createElement('div');
+        row.className = 'py-2.5 sm:grid sm:grid-cols-3 sm:gap-4';
+        const dt = document.createElement('dt');
+        dt.className = 'font-semibold text-espresso-700';
+        dt.textContent = label;
+        const dd = document.createElement('dd');
+        dd.className = 'mt-0.5 font-medium text-espresso-900 sm:col-span-2 sm:mt-0';
+        dd.textContent = value;
+        row.append(dt, dd);
+        summaryList.append(row);
+      }
+
+      function renderSummary(payload) {
+        summaryList.replaceChildren();
+        addSummaryRow('Guest Name', payload.fullName);
+        addSummaryRow('WhatsApp', payload.whatsapp);
+        addSummaryRow(
+          'Party Size',
+          `${payload.adults} Adult${payload.adults > 1 ? 's' : ''}${payload.children ? ` • Children: ${payload.children}` : ''}`
+        );
+
+        const events = [];
+        if (payload.attendingTnFeb10) events.push('Feb 10 Eve — Groom’s Arrival & Reception (TN)');
+        if (payload.attendingTnFeb11) events.push('Feb 11 Morn — Marriage Ceremony (TN)');
+        if (payload.attendingMduFeb13) events.push('Feb 13 Eve — Reception & Musical Performance (MDU)');
+        addSummaryRow('Events Attending', events.join(' | '));
+
+        if (payload.attendingTnFeb10 || payload.attendingTnFeb11) {
+          if (payload.tnStayNeeded === 'Yes') {
+            addSummaryRow(
+              'TN Stay',
+              `Yes — ${payload.tnRooms} room(s) | Check-in: ${formatDateTime(payload.tnCheckIn)} | Check-out: ${formatDateTime(payload.tnCheckOut)}`
+            );
+          } else {
+            addSummaryRow(
+              'TN Stay',
+              `Self-arranged${payload.tnSelfBookedHotel ? ` (${payload.tnSelfBookedHotel})` : ''}`
+            );
+          }
+          if (payload.tnTransportNeeded === 'Yes') {
+            addSummaryRow(
+              'TN Commute',
+              `Yes — ${payload.tnSeats} seat(s) for ${payload.tnTransportEvents.join(', ')}`
+            );
+          } else {
+            addSummaryRow('TN Commute', 'Not needed');
+          }
+        }
+
+        if (payload.attendingMduFeb13) {
+          if (payload.mduStayNeeded === 'Yes') {
+            addSummaryRow(
+              'MDU Stay',
+              `Yes — ${payload.mduRooms} room(s) | Check-in: ${formatDateTime(payload.mduCheckIn)} | Check-out: ${formatDateTime(payload.mduCheckOut)}`
+            );
+          } else {
+            addSummaryRow(
+              'MDU Stay',
+              `Self-arranged${payload.mduSelfBookedHotel ? ` (${payload.mduSelfBookedHotel})` : ''}`
+            );
+          }
+          if (payload.mduTransportNeeded === 'Yes') {
+            addSummaryRow('MDU Commute', `Yes — ${payload.mduSeats} seat(s)`);
+          } else {
+            addSummaryRow('MDU Commute', 'Not needed');
+          }
+        }
+
+        if (payload.notes) {
+          addSummaryRow('Notes', payload.notes);
+        }
+      }
+
+      // ---------- Client-side .ics Calendar Generator ----------
+      function escapeIcsText(str) {
+        return String(str)
+          .replace(/\\/g, '\\\\')
+          .replace(/\n/g, '\\n')
+          .replace(/;/g, '\\;')
+          .replace(/,/g, '\\,');
+      }
+
+      function generateIcsContent(payload) {
+        const nowStamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+        const calendarEvents = [];
+
+        // Times stored in UTC corresponding to IST (UTC+05:30)
+        if (payload.attendingTnFeb10) {
+          calendarEvents.push({
+            uid: 'wedding-tn-feb10-2027@rsvp',
+            start: '20270210T130000Z', // 18:30 IST
+            end: '20270210T163000Z',   // 22:00 IST
+            summary: "Groom's Arrival & Reception — Wedding Celebration",
+            location: "TN (Bride's Town) - Reception Venue",
+            description: 'Dress Code: Festive Ethnic / Indo-Western. Warm welcome and celebratory evening reception.',
+          });
+        }
+
+        if (payload.attendingTnFeb11) {
+          calendarEvents.push({
+            uid: 'wedding-tn-feb11-2027@rsvp',
+            start: '20270211T030000Z', // 08:30 IST
+            end: '20270211T070000Z',   // 12:30 IST
+            summary: 'Marriage Ceremony — Wedding Celebration',
+            location: "TN (Bride's Town) - Muhurtham Mandapam",
+            description: 'Dress Code: Traditional Silk / Ethnic Wear. Morning marriage ceremony and traditional feast.',
+          });
+        }
+
+        if (payload.attendingMduFeb13) {
+          calendarEvents.push({
+            uid: 'wedding-mdu-feb13-2027@rsvp',
+            start: '20270213T130000Z', // 18:30 IST
+            end: '20270213T170000Z',   // 22:30 IST
+            summary: 'Reception & Musical Performance — Wedding Celebration',
+            location: "MDU (Groom's Town) - Grand Reception Hall",
+            description: 'Dress Code: Evening Festive / Cocktail Ethnic. Evening reception, music, and dinner.',
+          });
+        }
+
+        const lines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Wedding RSVP//Feb 2027//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          'X-WR-CALNAME:Wedding Celebrations (Feb 2027)',
+        ];
+
+        calendarEvents.forEach((ev) => {
+          lines.push(
+            'BEGIN:VEVENT',
+            `UID:${ev.uid}`,
+            `DTSTAMP:${nowStamp}`,
+            `DTSTART:${ev.start}`,
+            `DTEND:${ev.end}`,
+            `SUMMARY:${escapeIcsText(ev.summary)}`,
+            `LOCATION:${escapeIcsText(ev.location)}`,
+            `DESCRIPTION:${escapeIcsText(ev.description)}`,
+            'END:VEVENT'
+          );
+        });
+
+        lines.push('END:VCALENDAR');
+        return lines.join('\r\n');
+      }
+
+      downloadIcsBtn.addEventListener('click', () => {
+        if (!lastSubmittedPayload) return;
+        const icsText = generateIcsContent(lastSubmittedPayload);
+        const blob = new Blob([icsText], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'wedding-rsvp-feb-2027.ics';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+
+      editRsvpBtn.addEventListener('click', () => {
+        confirmationCard.hidden = true;
+        form.hidden = false;
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        form.fullName.focus();
+      });
+
+      // ---------- Submission Handler ----------
+      function setLoadingState(loading) {
+        isSubmitting = loading;
+        submitBtn.disabled = loading;
+        submitSpinner.classList.toggle('hidden', !loading);
+        submitBtnLabel.textContent = loading ? 'Sending RSVP...' : 'Confirm & Send RSVP';
+      }
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (isSubmitting) return;
+
+        submitErrorBanner.classList.add('hidden');
+        if (!validateForm()) return;
+
+        const payload = buildPayload();
+        setLoadingState(true);
+
+        try {
+          if (SCRIPT_URL === 'PASTE_GOOGLE_APPS_SCRIPT_URL_HERE') {
+            // Allow local preview/testing before Apps Script URL is configured
+            console.info('RSVP Payload (configure SCRIPT_URL for live submission):', payload);
+            await new Promise((resolve) => setTimeout(resolve, 450));
+          } else {
+            await fetch(SCRIPT_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              body: JSON.stringify(payload),
+            });
+          }
+
+          lastSubmittedPayload = payload;
+          renderSummary(payload);
+          form.hidden = true;
+          confirmationCard.hidden = false;
+          confirmationCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          confirmationHeading.focus();
+        } catch (err) {
+          console.error('RSVP submission error:', err);
+          submitErrorText.textContent = 'We could not reach the RSVP server. Please check your connection and try again.';
+          submitErrorBanner.classList.remove('hidden');
+          submitErrorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } finally {
+          setLoadingState(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
